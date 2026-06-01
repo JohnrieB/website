@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="eng">
+
+<head>
+    <title>RAFTRAID 会社</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-icon">▲</span>
+            <div class="logo-text">
+                <h1>RAFTRAID</h1>
+                <p>会社</p>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#" onclick="showHomeView(event)" class="active" id="nav-home">Home</a></li>
+                <li><a href="#announcements-section" onclick="showAnnouncementsView(event)"
+                        id="nav-announcements">Announcements</a></li>
+                <li><a href="#" onclick="showAboutView(event)" id="nav-about">About us</a></li>
+                <li><a href="#" onclick="showServicesView(event)" id="nav-services">Services</a></li>
+                <li><a href="#" onclick="showContactView(event)" id="nav-contact">Contact</a></li>
+                <li><a href="process-logout.php" class="logout-btn">ログアウト</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div id="home-section" class="page-view active">
+        <section class="hero">
+            <div class="hero-content">
+                <h2> LOOK INTO THE FUTURE SOLUTION</h2>
+                <p>ENGINEERING.</p>
+
+            </div>
+        </section>
+
+        <main class="container">
+
+            <section class="section overview-section">
+                <h3 class="section-title">会社概要 | <span>Company Overview</span></h3>
+                <div class="grid grid-three">
+                    <div class="card overview-card">
+                        <i class="fa-solid fa-building card-icon"></i>
+                        <h4>会社名</h4>
+                        <p>RAFTRAID Engineering Co.</p>
+                    </div>
+                    <div class="card overview-card">
+                        <i class="fa-solid fa-location-dot card-icon"></i>
+                        <h4>所在地</h4>
+                        <p>静岡県御殿場市<br>(Gotemba, Shizuoka)</p>
+                    </div>
+                    <div class="card overview-card">
+                        <i class="fa-solid fa-users card-icon"></i>
+                        <h4>従業員数</h4>
+                        <p>150名<br>(150 persons)</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="announcements-section" class="section news-section">
+                <h3 class="section-title">お知らせ | <span>Latest Announcements</span></h3>
+                <div class="grid grid-three">
+                    <div class="card news-card">
+                        <span class="news-date">2026/04/25</span>
+                        <p class="news-text">
+                            <strong>ゴールデンウィーク休業のお知らせ</strong><br>
+                            Closure Period: 水曜日, 2026年4月29日 – 水曜日, 2026年5月06日<br>
+                            <span class="more-text">※4月30日・5月1日を含む / Including April 30 and May 1.<br>
+                                <br>
+                                5月7日（木）より通常通り営業いたします。<br>
+                                <br>
+                                期間中のお問い合わせは、5月7日以降に順次対応いたします。ご不便をおかけしますが、何卒よろしくお願い申し上げます。<br>
+                            </span>
+                        </p>
+                        <button class="btn-read-more" onclick="toggleReadMore(this)">Read More</button>
+                    </div>
+                    <div class="card news-card">
+                        <span class="news-date">2026</span>
+                        <p class="news-text"><strong>未来</strong></p>
+                    </div>
+                    <div class="card news-card">
+                        <span class="news-date">2026</span>
+                        <p class="news-text"><strong>休みの日</strong></p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <div id="about-detail-section" class="page-view">
+        <section class="detailed-about">
+            <div class="container">
+
+                <div class="about-header-block">
+                    <h3 class="section-title">会社概要 | <span>Corporate Profile</span></h3>
+                    <div class="company-profile-row">
+                        <div class="profile-item">
+                            <span class="label">会社名 / Company Name</span>
+                            <span class="value">RAFTRAID Engineering Co.</span>
+                        </div>
+                        <div class="profile-item">
+                            <span class="label">設立 / Establishment Date</span>
+                            <span class="value">2015年 (Established 2015)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-block corporate-philosophy">
+                    <h4>企業理念 | <span class="sub-lang">Corporate Philosophy</span></h4>
+                    <p>
+                        A company that contributes to society and realizes the happiness of its employees and their
+                        families.
+                    </p>
+                </div>
+                <div class="about-block no-employee">
+                    <h4>従業員数 | <span class="sub-lang">Number of employees</span></h4>
+                    <p>
+                        150名（2024年3月時点）
+                    </p>
+                </div>
+                <div class="about-block certificate">
+                    <h4>認証 | <span class="sub-lang">Certificate</span></h4>
+                    <p>
+                        Dispatch business license number<br>
+                        Sect 08-300473<br>
+                        ISO27001: Certification registration number<br>
+                        ISMS/0393<br>
+                    </p>
+                </div>
+
+                <div class="about-why-us">
+                    <h4>当社の強み | <span class="sub-lang">Why Choose Us</span></h4>
+                    <div class="why-us-list">
+
+                        <div class="why-list-item">
+                            <div class="why-item-header">
+                                <span class="icon-marker">✔</span>
+                                <h5>End-to-End Comprehensive Support (一気通貫のサポート体制)</h5>
+                            </div>
+                            <p>From initial R&D and requirements definition to design, testing, and long-term
+                                maintenance, we cover every stage of the lifecycle across IT, electronics, mechanics,
+                                and plant design.</p>
+                        </div>
+
+                        <div class="why-list-item">
+                            <div class="why-item-header">
+                                <span class="icon-marker">✔</span>
+                                <h5>Cutting-Edge Technology & Design Engineering (最先端技術とデザインの融合)</h5>
+                            </div>
+                            <p>We don't just build functional backend systems; we fuse them with intuitive UI/UX design,
+                                transforming complex technical constraints into smooth, user-friendly experiences.</p>
+                        </div>
+
+                        <div class="why-list-item">
+                            <div class="why-item-header">
+                                <span class="icon-marker">✔</span>
+                                <h5>Flexible Delivery Models: On-Site & Outsourced (柔軟な支援スタイル)</h5>
+                            </div>
+                            <p>Whether you need high-level project managers and engineers on-site individually or as a
+                                team, or cost-effective, secure development at our dedicated in-house center, we adapt
+                                to your project needs.</p>
+                        </div>
+
+                        <div class="why-list-item">
+                            <div class="why-item-header">
+                                <span class="icon-marker">✔</span>
+                                <h5>Focus on Quality, Safety, and Cost Efficiency (品質・安全・コスト削減の追求)</h5>
+                            </div>
+                            <p>We are committed to reforming workflows to eliminate waste, lower development costs,
+                                secure confidential information, and ensure strict compliance with deadlines—allowing
+                                you to focus entirely on your core business.</p>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <div class="about-office-showcase">
+                    <h4>事業所 | <span class="sub-lang">Our Office Facility</span></h4>
+                    <div class="slider-container">
+                        <button class="slider-btn pre-btn" onclick="moveSlider(-1)">&#10094;</button>
+                        <button class="slider-btn next-btn" onclick="moveSlider(1)">&#10095;</button>
+                        <div class="slider-wrapper">
+                            <div class="slider-track" id="office-track">
+                                <div class="office-slide">
+                                    <div class="slide-image" style="background-image: url('office.jpg');"></div>
+                                    <div class="office-caption">
+                                        <h5>御殿場務所 (Gotemba Office)</h5>
+                                        <p>Our training office</p>
+                                    </div>
+                                </div>
+                                <div class="office-slide">
+                                    <div class="slide-image" style="background-image: url('ibaraki.jpg');"></div>
+                                    <div class="office-caption">
+                                        <h5>茨城事務所 (Ibaraki Office)</h5>
+                                        <p>Our core main Office.</p>
+                                    </div>
+                                </div>
+                                <div class="office-slide">
+                                    <div class="slide-image" style="background-image: url('tokyo.jpg');"></div>
+                                    <div class="office-caption">
+                                        <h5>東京事務所 (Tokyo Office)</h5>
+                                        <p>Our core technology operations </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-services-preview">
+                    <h4>事業内容 | <span class="sub-lang">Services Preview</span></h4>
+                    <div class="services-shadow-box">
+
+                        <div class="service-preview-item">
+                            <i class="fa-solid fa-code service-preview-icon"></i>
+                            <h5>Software</h5>
+                            <p>Custom database tools, automation scripts, and clean architecture designs.</p>
+                        </div>
+
+                        <div class="service-preview-item">
+                            <i class="fa-solid fa-microchip service-preview-icon"></i>
+                            <h5>Hardware</h5>
+                            <p>Precision hardware engineering, circuits, and system diagnostics.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+    <div id="services-section" class="page-view">
+        <section class="detailed-services">
+            <div class="container">
+                <h3 class="section-title">事業内容 | <span>Our Services</span></h3>
+
+                <div class="services-main-grid">
+
+                    <div class="service-main-card">
+                        <div class="service-card-header">
+                            <img src="coding.gif" alt="Software" class="service-preview-gif">;
+                            <h4>Software Business <br><span>ソフトウェア開発</span></h4>
+                        </div>
+                        <p>We provide comprehensive end-to-end development. From initial requirements definition to
+                            architecture design, coding, testing, and system maintenance.</p>
+                        <ul class="service-sub-list">
+                            <li>Business System Development</li>
+                            <li>Web & Cloud Application Design</li>
+                            <li>Database Architecture & Optimization</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-main-card">
+                        <div class="service-card-header">
+                            <img src="hardware.gif" alt="Hardware" class="service-preview-gif">;
+                            <h4>Hardware Business <br><span>電気・電子・ハードウェア</span></h4>
+                        </div>
+                        <p>Specialized engineering support for precision electronic circuits, embedded controls, device
+                            manufacturing, and hardware verification.</p>
+                        <ul class="service-sub-list">
+                            <li>Electrical & Electronic Circuit Design</li>
+                            <li>Embedded System Development</li>
+                            <li>Hardware Evaluation & Testing</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <div id="contact-section" class="page-view">
+        <div class="section-title-bar">
+            <h3>inquiry</h3>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-hero">
+                <img src="cont.jpg" alt="Contact Us">
+            </div>
+
+            <div class="contact-info">
+                <p class="phone-number">TEL 029-264-2290 ・ FAX 029-264-2293</p>
+
+                <div class="contact-methods">
+                    <a href="tel:0292642290" class="contact-icon-box">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>For telephone inquiries, please click here.</span>
+                    </a>
+
+                    <a href="mailto:info@raftraid.com" class="contact-icon-box">
+                        <i class="fas fa-envelope"></i>
+                        <span>For inquiries via email, please click here.</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
